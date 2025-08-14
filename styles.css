@@ -1,0 +1,33 @@
+*{
+    padding: 0;
+    margin: 0;
+    color: white;
+}
+.navbar{
+    background-color: #04034d;
+    height: 60px;
+}
+.title{
+    color: #f08804;
+    font-size: 25px;
+}
+.contact{
+    margin-left: 30px;
+}
+.searchButton{
+    color:white;
+    background-color: orange;
+}
+a{
+    margin-right: 200px;
+    text-decoration: none;
+}
+
+footer{
+    background-color: #04034d;
+    height: 100px;
+    width: 100%;
+}
+.content-area-box{
+    color:black;
+}
